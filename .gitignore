@@ -1,0 +1,51 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+.vercel
+.vscode/*
+!.vscode/extensions.json
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local design sources and generated review artifacts. The production site
+# only reads runtime media from public/.
+.playwright-cli/
+Dylan 作品展示/
+/assets/
+backups/
+canvas/
+/output/
+/outputs/
+/tmp/
+/work/
+人物素材图/
+output-*.png
+*.tsbuildinfo
+
+# Local-only QA screenshots and superseded runtime assets. Kept on disk so
+# earlier iterations remain recoverable, but excluded from the public archive.
+docs/patch-reports/screenshots/
+public/assets/hero/archive-save.mp4
+public/assets/hero/archive.mp4
+public/assets/hero/hero-boot-final.mp4
+public/assets/hero/hero-idle-final.mp4
+public/assets/hero/idle-pingpong.mp4
+public/assets/hero/idle-poster.jpg
+public/assets/hero/idle-poster.png
+public/assets/hero/idle.mp4
+public/assets/hero/startup.mp4
+public/assets/identity/dylan-id-card.png
+public/assets/project-cases/onmyoji-arena.png
+public/assets/skill-icons/bilibili.png
+public/assets/skill-icons/chatgpt.png
+public/assets/skill-icons/claude.png
+public/assets/skill-icons/codex.png
+public/assets/skill-icons/douyin.png
+public/assets/skill-icons/kling.png
+public/assets/skill-icons/libtv.png
+public/assets/skill-icons/openclaw.jpeg
+public/assets/skill-icons/seedance.png
+public/assets/skill-icons/wechat.png
